@@ -1,0 +1,118 @@
+//Program to check whether the number is disible  by 3
+let a = Number(prompt("Enter the number : "));
+if (a % 3 === 0) {
+  console.log("The number is divisible by 3");
+} 
+else {
+  console.log("It is not divisible by 3");
+}
+
+//Program to check whether the number is divisible by 5
+let a1 = Number(prompt("Enter the number : "));
+if (a1 % 5 === 0) {
+  console.log("The number is divisible by 5");
+} 
+else {
+  console.log("It is not divisible by 5");
+}
+
+//Program to check the whether the number is divisible by 5&3
+let a2 = Number(prompt("Enter the number : "));
+if (a2 % 3 === 0 && a2 % 5 === 0) {
+  console.log("The number is divisible by 5& 3");
+}
+else {
+  console.log("It is not divisible by 3 & 5");
+}
+
+//Program to check whether the current time is AM or PM
+let time = new Date();
+let t = time.getHours();
+if (t > 0 && t <= 12) {
+  console.log(`It is ${t} PM`);
+} 
+else {
+  console.log("It is AM");
+}
+
+//Program to check the current date
+let date = new Date();
+console.log(date.getDate());
+
+//Program to check the current month
+let month = new Date();
+let m = month.getMonth();
+if (m === 0) {
+  console.log("January");
+} 
+else if (m === 1) {
+  console.log("February");
+} 
+else if (m === 2) {
+  console.log("March");
+}
+else if (m === 3) {
+  console.log("April");
+} 
+else if (m === 4) {
+  console.log("May");
+} 
+else if (m === 5) {
+  console.log("June");
+} 
+else if (m === 6) {
+  console.log("July");
+} 
+else if (m === 7) {
+  console.log("August");
+} 
+else if (m === 8) {
+  console.log("september");
+} 
+else if (m === 9) {
+  console.log("october");
+} 
+else if (m === 10) {
+  console.log("November");
+} 
+else {
+  console.log("december");
+}
+
+//Program to check whether the student is pass pr fail by take 5 sub marks from user
+let js = Number(prompt("Enter marks"));
+let py = Number(prompt("Enter marks"));
+let SQL = Number(prompt("Enter marks"));
+let HTML = Number(prompt("Enter marks"));
+let CSS = Number(prompt("Enter marks"));
+if (
+  js <= 0 || py <= 0 || SQL <= 0 || HTML <= 0 || CSS <= 0 || js > 100 || py > 100 || SQL > 100 || HTML > 100 || CSS > 100) {
+  alert("Enter proper marks");
+} 
+else if (js >= 35 && py >= 35 && SQL >= 35 && HTML >= 35 && CSS >= 35) {
+  console.log("You are pass");
+} 
+else {
+  console.log("You are failed");
+}
+
+//Program to check the current day
+let day = new Date();
+let d = day.getDay();
+if (d === 0) {
+  console.log("It is Sunday");
+} 
+else if (d === 1) {
+  console.log("It is Monday");
+} 
+else if (d === 2) {
+  console.log("It is Tuesday");
+} else if (d === 3) {
+  console.log("It is Wednesday");
+} else if (d === 4) {
+  console.log("It is Thursday");
+} else if (d === 5) {
+  console.log("It is Friday");
+} else {
+  console.log("It is Saturday");
+}
