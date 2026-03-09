@@ -1,0 +1,90 @@
+//Program to check the eligible to vote using nested conditions
+let age = Number(prompt("Enter the age"));
+if (age >= 120 || age <= 0) {
+  alert("please provide proper age");
+} else if (age >= 18) {
+  console.log("You are eligible to vote");
+  gender = prompt("Enter the gender").toLocaleLowerCase();
+  if (gender === "m" || gender === "male") {
+    console.log("Stand in male line");
+  } else if (gender === "f" || gender === "female") {
+    console.log("stand in female line");
+  } else if (gender === "o" || gender === "other") {
+    console.log("stand in others line");
+  } else {
+    alert("Please provide proper input");
+  }
+} else if (age < 18) {
+  console.log("not eligible to vote");
+} else {
+  alert("please provide proper input");
+}
+
+//Write a program to calculate total amount after discount
+let amount=Number(prompt("Enter the amount: "))
+let disc=0
+if(isNaN(amount)){
+  alert("Please provide proper input")
+}
+else if (amount<=0){
+  alert("The amount should be positive ")
+}
+else{
+  if(amount>=10000){
+    disc=10
+  }
+  else if(amount>=9000){
+    disc=9
+  }
+  else if(amount>=8000){
+    disc=8
+  }
+  else if(amount>=7000){
+    disc=7
+  }
+  else if(amount>=6000){
+    disc=6
+  }
+  else if(amount>=5000){
+    disc=5
+  }
+  else{
+    console.log("You don't get any discount")
+  }
+  let total=amount-(amount*disc)/100
+  console.log(`You got ${disc}% discount , the total payable amount is ${total}`)
+}
+
+//Write a program to check whether the student has secured dist , first class, pass or fail by collecting 5 subject marks
+let java = Number(prompt("Enter java marks"));
+let c = Number(prompt("Enter c marks"));
+let python = Number(prompt("Enter python marks"));
+let sql = Number(prompt("Enter sql marks"));
+let html = Number(prompt("Enter html marks"));
+let all = python + c + java + sql + html;
+let percentage = (all / 500) * 100;
+if (isNaN(all)) {
+  alert("Provide proper input");
+} else if (java < 0 || sql < 0 || python < 0 || c < 0 ||  html < 0 ||  java > 100 ||  sql > 100 ||  python > 100 ||  c > 100 ||  html > 100) {
+  alert("Provide proper marks");
+} 
+else if(c<35 ||python<35 || sql<35 || html<35 ||java<35){
+    console.log("Fail")
+}
+else {
+  if (percentage >= 90) {
+    console.log("distinction");
+  } 
+  else if (percentage >= 80) {
+    console.log("first class");
+  } 
+  else if (percentage >= 70) {
+    console.log("Second class");
+  } 
+  else if (percentage >= 35) {
+    console.log("passed");
+  } 
+  else {
+    console.log("fail");
+  }
+}
