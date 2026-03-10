@@ -1,0 +1,34 @@
+//write a prgm to calculate amount of a total electric unit consume
+//conditions- 
+//units     bill
+//0-100     4rs/unit
+//101-200   6rs
+//201-400   8rs
+//400<      10rs
+
+let units=Number(prompt("Enter the units"))
+let amount=0
+if (units<0){
+    alert("Units should be positive")
+}
+else if(isNaN(units)){
+    console.log("please provide proper input")
+}
+else{
+    if(units>401){
+        amount=400*10
+        units-=400
+    }
+    if(units>=201){
+        amount+=200*8
+        units-=200
+    }
+    if(units>=101){
+        amount+=100*6
+        units-=100
+    }
+    if(units>0){
+        amount+=units*4
+    }
+    console.log(amount)
+}
