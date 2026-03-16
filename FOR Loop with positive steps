@@ -1,0 +1,65 @@
+//FOR LOOP
+
+//WAP to print the numbers range from 1 to 10
+for(i=1;i<=10;i++){
+    console.log(i)
+}
+
+//WAP to print a number range from 50-75
+for(i=50;i<=75;i++){
+    console.log(i)
+}
+
+//WAP to print a number range from 1-100 which is multiples of 2 without using if condition
+for(let i=0;i<=100;i+=2){
+    console.log(i)
+}
+
+//WAP to print a number range from 1-100 which is multiples of 5 
+for(let i=0;i<=100;i+=5){ //if we use constant it raises a error
+    console.log(i)
+}
+
+//WAP to print a number range from 1-100 which is multiples of 10
+for(let i=0;i<=100;i+=10){
+    console.log(i)
+}
+
+//WAP to print a number ranges from a&b given by the user
+let a=Number(prompt("Enter the starting value of range: "))
+let b=Number(prompt("Enter the ending value of range: "))
+if(a>b ){
+    alert("a should be lesser than b")
+}
+else if (isNaN(a) || isNaN(b)){
+    alert("Please provide a number")
+}
+else{
+for(let i=a;i<=b;i++){
+    console.log(i)
+}
+}
+
+//WAP to print multiplication table as per user choice
+let a=Number(prompt("Enter the number for multiplication table: "))
+if(isNaN(a) || a<0){
+    alert("Invalid input")
+}
+else{
+for(let i=0;i<=10;i++){
+    console.log(`${a} * ${i} = ${a*i}`)
+}
+}
+
+//To print a multiplication table of as per user given range from a-b
+let a=Number(prompt("Enter the number for multiplication table: "))
+let x=Number(prompt("enter starting value"))
+let y=Number(prompt("enter ending value"))
+if(isNaN(a && x && y) || x<0 || y<0 || (x>y) ){
+    alert("Invalid input")
+}
+else{
+for(let i=x;i<=y;i++){
+    console.log(`${a} * ${i} = ${a*i}`)
+}
+}
