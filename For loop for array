@@ -1,0 +1,53 @@
+//for printing all names separately
+let names=["manasa","vatsala","harnoor","adarsh","jeeshan"]
+for (i=0;i<=(names.length-1);i++){ 
+    console.log(names[i])
+}
+
+//write a prgm to write the names of foods (10 elments array) & print foods in capital letter
+let food=["chapathi","rice","biriyani","kabab","roti","eggrice","palav","upma","chithranna","puliogare"]
+for(i=0;i<food.length;i++){
+    console.log(food[i].toUpperCase())
+}
+
+//WAP to print names of 10 students in a array if your name is present ,make your name only capita; letter
+let names=["vatsala","manasa","harnoor","daneshwari","poornima","adarsh","vaishu","gavi","sinchu","bhoomi","nikhil"]
+for(i=0;i<names.length;i++){
+    if(names[i]==="manasa"){
+        console.log(names[i].toUpperCase())
+    }
+    else{
+        console.log(names[i])
+    }
+}
+
+//WAP to create an array of 10 names & print the names , first & last letter should be capital
+let names=["vatsala","manasa","harnoor","daneshwari","poornima","adarsh","vaishu","gavi","sinchu","bhoomi","nikhil"]
+for (i=0;i<names.length;i++){
+    let p=names[i].split("")
+    p[0]=p[0].toUpperCase()
+    p[p.length-1]=p[p.length-1].toUpperCase()
+    console.log(p.join(""))
+}
+
+//WAP to print 10 names in array each name make it capital and return it in a new array and reverse that array
+let names=["vatsala","manasa","harnoor","daneshwari","poornima","adarsh","vaishu","gavi","sinchu","bhoomi","nikhil"]
+let new_arr=[]
+for (i=0;i<names.length;i++){
+    new_arr.push(names[i].toUpperCase())//we can use unshift here to reverse the array
+}
+console.log(new_arr)
+console.log(new_arr.reverse())//reversing the array
+
+//WAP to print 10 names , in that make ravi & shastry uppercase and push to new array
+let names=["ravi","manasa","harnoor","shastry","poornima","adarsh","vaishu","gavi","sinchu","bhoomi","nikhil"]
+let new_arr=[]
+for(i=0;i<names.length;i++){
+    if(names[i]==="ravi" || names[i]==="shastry"){
+        new_arr.push(names[i].toUpperCase())
+    } 
+    else{
+        new_arr.push(names[i])
+    }
+}
+console.log(new_arr)
