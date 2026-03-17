@@ -1,0 +1,40 @@
+//WAP to reverse the array of [apple,mango,banana,grapes,pineapple,orange]
+let fruits=["apple","mango","banana","grapes","pineapple","orange"]
+let arr=[]
+for(i=(fruits.length-1);i>=0;i--){
+    arr.push(fruits[i])
+}
+console.log(arr)
+
+//wap to reverse the elements in the array of ravi and shashtry 
+let fruits=["apple","mango","ravi","banana","grapes","shastry","pineapple","orange"]
+let arr=[]
+for(i=(fruits.length-1);i>=0;i--){
+    if(fruits[i]==="ravi" || fruits[i]==="shastry"){
+        arr.push(fruits[i].toUpperCase())
+    }
+    else{
+        arr.push(fruits[i])
+        }
+}
+console.log(arr)
+
+// make the ravi and shastry reversed without using reverse method and uppercase,and the whole array is reversed
+let fruits=["apple","mango","ravi","banana","grapes","shastry","pineapple","orange"]
+let arr=[]
+for(i=fruits.length-1;i>=0;i--){
+    if(fruits[i]==="ravi" || fruits[i]==="shastry" ){
+        let n=fruits[i]
+        let rev=[""]
+        for(j=n.length-1;j>=0;j--){
+            rev+=n[j].toUpperCase() 
+        }
+        arr.push(rev)
+    }
+    else{
+        arr.push(fruits[i])
+        }
+}
+console.log(arr)
+
+
